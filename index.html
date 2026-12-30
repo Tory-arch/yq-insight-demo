@@ -1010,14 +1010,13 @@ mark {
 .page {
   animation: appear 0.22s var(--ease);
 }
+/* 保持抽屉相对视口定位，页面淡入时不改变抽屉的宽度和起点。 */
 @keyframes appear {
   from {
     opacity: 0.44;
-    transform: translateY(3px);
   }
   to {
     opacity: 1;
-    transform: none;
   }
 }
 @keyframes pop {
@@ -2196,6 +2195,7 @@ td .id-code,
   justify-content: flex-end;
   align-items: stretch;
   padding: 0;
+  overflow: hidden;
 }
 .side > .dialog {
   border-radius: 0;
